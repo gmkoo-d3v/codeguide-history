@@ -1,0 +1,10 @@
+.DS_Store
+*.bak
+.idea/
+.vscode/
+*.swp
+*.ppt
+*.pptx
+node_modules/
+_site/
+.museum-build-*/
