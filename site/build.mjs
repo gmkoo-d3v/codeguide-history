@@ -6,6 +6,7 @@ import { Marked } from 'marked';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const output = path.join(root, '_site');
 const scratch = fs.mkdtempSync(path.join(root, '.museum-build-'));
+const museumReadmeURL = 'https://github.com/gmkoo-d3v/codeguide-history#readme';
 const skillURL = 'https://github.com/gmkoo-d3v/codeguide';
 const exhibitRoot = 'exhibits/codeguide-skeleton/generated';
 const assetFiles = new Set();
@@ -71,7 +72,7 @@ function renderMarkdown(source, page, content) {
 function shell(page, title, body) {
   const link = to => relative(page, to);
   return '<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#faf9f6"><title>'+esc(title)+' · CodeGuide History</title><link rel="icon" href="data:,"><link rel="stylesheet" href="'+link('assets/museum.css')+'"></head><body>'+
-    '<a class="skip" href="#main">본문으로</a><header class="mast"><div class="frame mast-inner"><a class="brand" aria-label="CodeGuide History 홈" href="'+link('index.html')+'"><i class="book" aria-hidden="true"></i>CodeGuide <span>History</span></a><nav aria-label="주요 메뉴"><a href="'+link('timeline/01-ai-cli-orchestration.html')+'">개발 과정</a><a href="'+link('exhibits/index.html')+'">전시 자료</a><a class="repo" href="'+skillURL+'">스킬 저장소</a></nav></div></header>'+
+    '<a class="skip" href="#main">본문으로</a><header class="mast"><div class="frame mast-inner"><a class="brand" aria-label="CodeGuide History 홈" href="'+link('index.html')+'"><i class="book" aria-hidden="true"></i>CodeGuide <span>History</span></a><nav aria-label="주요 메뉴"><a href="'+link('timeline/01-ai-cli-orchestration.html')+'">개발 과정</a><a href="'+link('exhibits/index.html')+'">전시 자료</a><a href="'+museumReadmeURL+'">GitHub README</a><a class="repo" href="'+skillURL+'">스킬 저장소</a></nav></div></header>'+
     '<main id="main" class="frame">'+body+'</main><footer class="frame"><a href="'+link('index.html')+'">CodeGuide History</a><a href="'+skillURL+'">CodeGuide 사용법·소스 코드</a></footer></body></html>';
 }
 function section(blocks, title) {
