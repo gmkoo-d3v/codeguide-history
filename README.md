@@ -2,7 +2,10 @@
 
 **CodeGuide History · `codeguide-history`**
 
-[GitHub Pages에서 포트폴리오 보기](https://gmkoo-d3v.github.io/codeguide-history/)
+
+[← 포트폴리오로 돌아가기](https://github.com/gmkoo-d3v/portfolio)
+
+<!-- [GitHub Pages에서 포트폴리오 보기](https://gmkoo-d3v.github.io/codeguide-history/) -->
 
 AI와 작업할 때 세션이 바뀌면 지난 결정과 그 이유를 다시 설명해야 했습니다. CodeGuide는 AI에게 일을 나누어 맡기던 초기 규칙에서 출발해, 다음 세션이 이전 작업의 결정과 검증 결과를 이어받을 수 있는 도구로 발전했습니다.
 
